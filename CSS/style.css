@@ -1,0 +1,52 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Bodoni Moda', Georgia, serif;
+}
+body{
+    background-color: #FFFCF0;
+    color: #573546;
+    line-height: 1.6;
+}
+header{
+    background-color: #EFC3D7;
+    color: white;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+header h1{
+    margin: 1rem;
+    font-weight: 500;
+    color: #573546;
+    letter-spacing: -0.02em;
+}
+main{
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+#search-input{
+    width: 100%;
+    max-width: 450px;
+    padding: 0.75rem 1rem;
+    border-radius: 25px;
+    font-size: 1rem;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+.recipe-card{
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: transform 0.25s;
+}
+.recipe-card:hover{
+    transform: translateY(-4px);
+}
+
