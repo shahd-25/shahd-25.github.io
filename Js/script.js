@@ -2,7 +2,7 @@ const recipes = [
     {
         title: "Over Night Focaccia",
         time: "45 min baking time (+ over night rising)",
-        image: "",
+        image:"images/focaccia.jpg",
         ingredients: [
             "500g white bread flour (12% protein content or higher)",
             "390-420ml warm water (around 40C)",
@@ -24,7 +24,7 @@ const recipes = [
     {
         title: "Chocolate Chip Cookies",
         time: "15-20 min baking time",
-        image: "",
+        image: "images/cookies.jpg",
         ingredients: [
             "200g unsalted butter (softened)",
             "250g white suger (1 cups)",
