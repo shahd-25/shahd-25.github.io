@@ -73,7 +73,7 @@ function openModal(recipe){
     document.getElementById("modal-title").textContent = recipe.title;
     document.getElementById("modal-time").textContent =`Prep time: ${recipe.time}`;
 
-    const ingredientsList = document.getElementById("modal-ingdedients");
+    const ingredientsList = document.getElementById("modal-ingredients");
     ingredientsList.innerHTML = "";
     recipe.ingredients.forEach(ingredient =>{
         const  li = document.createElement("li");
