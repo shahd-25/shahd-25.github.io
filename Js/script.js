@@ -44,4 +44,59 @@ const recipes = [
             "You can freeze them and bake them whenever you crave some"
 
     }
-]
+];
+const listContainer = document.getElementById("recipe-list");
+const searchInput = document.getElementById("search-input");
+const modal = document.getElementById("recipe-modal");
+const closeModal = document.getElementById("close-modal");
+
+function displayRecipes(filteredRecipes){
+    listContainer.innerHTML = "";
+
+    filteredRecipes.forEach((recipe) => {
+        const card = document.createElement("div");
+        card.classList.add("recipe-card");
+
+        card.innerHTML =`
+        <img src="${recipe.image}"alt="${recipe.title}" onerror="this.src=''">
+        <div class="card-text">
+                <h3>${recipe.title}</h3>
+                <p>Prep time: ${recipe.time}</p>
+            </div>
+        `;
+        card.addEventListener("click", ()=> openModal(recipe));
+        listContainer.appendChild(card);
+    });
+}
+
+function openModal(recipe){
+    document.getElementById("modal-title").textContent = recipe.title;
+    document.getElementById("modal-time").textContent =`Prep time: ${recipe.time}`;
+
+    const ingredientsList = document.getElementById("modal-ingdedients");
+    ingredientsList.innerHTML = "";
+    recipe.ingredients.forEach(ingredient =>{
+        const  li = document.createElement("li");
+        li.textContent = ingredient;
+        ingredientsList.appendChild(li);
+    });
+
+    document.getElementById("modal-instructions").textContent = recipe.instructions;
+    modal.classList.remove("hidden");
+}
+
+closeModal.addEventListener("click", () => modal.classList.add("hidden"));
+modal.addEventListener("click", (e) => {
+    if(e.target === modal)modal.classList.add("hidden");
+});
+
+searchInput.addEventListener("input", (e) => {
+    const query = e.target.value.toLowerCase();
+    const filtered = recipes.filter(r => r.title.toLowerCase().includes(query) ||
+    r.ingredients.some(i => i.toLowerCase().includes(query))
+    );
+    displayRecipes(filtered);
+
+});
+// Display all recipes on startup
+displayRecipes(recipes);
