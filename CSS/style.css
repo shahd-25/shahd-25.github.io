@@ -49,4 +49,50 @@ main{
 .recipe-card:hover{
     transform: translateY(-4px);
 }
-
+.recipe-card img{
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background-color: #FFFCF0;
+}
+.card-text{
+    padding: 1.2rem;
+}
+.card-text h3{
+    margin-bottom: 0.4rem;
+    color: #573546;
+}
+/*Modal windo*/
+.modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #FFFCF0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+.hidden{
+    display: none;
+}
+.modal-content{
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 85vh;
+    overflow-y: auto;
+    position: relative;
+}
+.close-btn{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+.modal-content ul{
+    margin: 0.5rem 0 1.2rem 1.5rem;
+}
