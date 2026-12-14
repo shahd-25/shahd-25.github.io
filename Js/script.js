@@ -14,11 +14,11 @@ const recipes = [
             "Toppings og choise (rosemary, olives, peppers, onions, jalapenos, cheese, etc.)"
         ],
         instructions: "Sart with 390ml warm water and mix the yeast, honey, olive oil, flour, and sea salt. " +
-            "Adding up to 420ml water if needed until you get a soft, cohesive dough" +
-            "(if using all-purpose flour, reduse water by 40ml.)" +
-            "Let the dough rise and preform stretch-and-folds every 15 min about 4 times," +
-            "then let it rise for 8 hours in the frige until airy and doubled in size." +
-            "transfer to an oiled pan with smooth side up. Drizzel generouslywith olive oil, dimple teh dough with your fingers, and add flaky salt" +
+            "Adding up to 420ml water if needed until you get a soft, cohesive dough " +
+            "(if using all-purpose flour, reduse water by 40ml). " +
+            "Let the dough rise and preform stretch-and-folds every 15 min about 4 times, " +
+            "then let it rise for 8 hours in the frige until airy and doubled in size. " +
+            "Transfer to an oiled pan with smooth side up. Drizzel generouslywith olive oil, dimple teh dough with your fingers, and add flaky salt. " +
             "Bake on the lowest rack in the oven at 220C for 40-45 minutes until deep golden brown."
     },
     {
@@ -37,11 +37,11 @@ const recipes = [
             "200g light chocolate"
         ],
         instructions: "Cream the softened butter, white sugar and brown sugar together until light in color. " +
-            "Add the eggs and vanilla extract, and mix until well combined" +
-            "Gently fold int the dray igredients until just combined, then stir in the chocolate chunks" +
+            "Add the eggs and vanilla extract, and mix until well combined." +
+            "Gently fold int the dray igredients until just combined, then stir in the chocolate chunks. " +
             "Let the dough chill in the fridge from 1-2 hous" +
-            "After that scoop them into 75g balls" +
-            "You can freeze them and bake them whenever you crave some"
+            "After that scoop them into 75g balls. " +
+            "You can freeze them and bake them whenever you crave some."
 
     }
 ];
